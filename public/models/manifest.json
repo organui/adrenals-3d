@@ -38,8 +38,8 @@
   },
   "runtime": {
     "file": "adrenals.glb",
-    "bytes": 552428,
-    "sha256": "5120820daf70658f11987ecde639fe3e10c3a738df78af1d265ecadcf41b44b6"
+    "bytes": 124636,
+    "sha256": "e141b987696dff7914b53687120f0014154b311302c31d67455139ac60301f5c"
   },
   "structures": [
     {
